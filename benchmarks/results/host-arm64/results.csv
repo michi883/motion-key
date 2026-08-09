@@ -1,0 +1,3 @@
+model,size_kib,accuracy,latency_p50_ms,latency_p95_ms,latency_mean_ms,runs,threads,env_label,platform,machine,python,tensorflow,threads,timestamp
+model_fp32.tflite,116.9,1.0,0.005,0.005,0.005,300,1,host-arm64,macOS-26.5.2-arm64-arm-64bit,arm64,3.11.15,2.19.1,1,2026-07-31T10:55:31-0400
+model_int8.tflite,39.7,1.0,0.002,0.002,0.002,300,1,host-arm64,macOS-26.5.2-arm64-arm-64bit,arm64,3.11.15,2.19.1,1,2026-07-31T10:55:31-0400

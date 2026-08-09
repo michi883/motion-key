@@ -1,0 +1,6 @@
+{
+  "fp32_bytes": 119680,
+  "int8_bytes": 40672,
+  "size_ratio": 2.94,
+  "tensorflow": "2.19.1"
+}

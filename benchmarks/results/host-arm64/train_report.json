@@ -1,0 +1,53 @@
+{
+  "train_seconds": 0.76,
+  "epochs_run": 12,
+  "holdout_accuracy": 1.0,
+  "num_sequences_train": 555,
+  "num_sequences_holdout": 39,
+  "num_classes": 4,
+  "demos_per_class": {
+    "_background": 20,
+    "sample_one": 10,
+    "sample_three": 10,
+    "sample_two": 10
+  },
+  "sequences_per_class": {
+    "_background": 60,
+    "sample_one": 30,
+    "sample_three": 30,
+    "sample_two": 30
+  },
+  "classes": [
+    {
+      "index": 0,
+      "name": "_background",
+      "display_name": "Everyday movements",
+      "action": null
+    },
+    {
+      "index": 1,
+      "name": "sample_one",
+      "display_name": "sample one",
+      "action": "TOGGLE_RECORDING"
+    },
+    {
+      "index": 2,
+      "name": "sample_three",
+      "display_name": "sample three",
+      "action": "TELEPROMPTER_NEXT"
+    },
+    {
+      "index": 3,
+      "name": "sample_two",
+      "display_name": "sample two",
+      "action": "MARK_HIGHLIGHT"
+    }
+  ],
+  "sequence_frames": 24,
+  "channels": 64,
+  "params": 28628,
+  "machine": "arm64",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.15",
+  "tensorflow": "2.19.1"
+}

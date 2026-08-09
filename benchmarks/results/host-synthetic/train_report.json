@@ -1,0 +1,37 @@
+{
+  "train_seconds": 0.79,
+  "epochs_run": 12,
+  "holdout_accuracy": 1.0,
+  "num_sequences_train": 555,
+  "num_sequences_holdout": 39,
+  "num_classes": 4,
+  "classes": [
+    {
+      "index": 0,
+      "name": "_background",
+      "action": null
+    },
+    {
+      "index": 1,
+      "name": "sample_one",
+      "action": "TOGGLE_RECORDING"
+    },
+    {
+      "index": 2,
+      "name": "sample_three",
+      "action": "TELEPROMPTER_NEXT"
+    },
+    {
+      "index": 3,
+      "name": "sample_two",
+      "action": "MARK_HIGHLIGHT"
+    }
+  ],
+  "sequence_frames": 24,
+  "channels": 64,
+  "params": 28628,
+  "machine": "arm64",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.15",
+  "tensorflow": "2.19.1"
+}

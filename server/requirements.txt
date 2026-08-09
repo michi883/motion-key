@@ -1,0 +1,8 @@
+# The server shares the trainer's virtualenv — install everything with:
+#     ./scripts/setup.sh
+# which runs `pip install -e trainer[dev,server]`.
+# These lines mirror the `server` extra in trainer/pyproject.toml so this
+# file keeps working for anyone who installs it directly.
+fastapi>=0.111
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9

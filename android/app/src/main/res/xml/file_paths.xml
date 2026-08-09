@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What the FileProvider is allowed to hand out.
+
+  Exactly one directory: `files/media`, where MotionKey writes the photos and
+  videos gestures capture. Sharing is the only way a capture leaves the app, and
+  it happens because the user tapped Share — so the grant is scoped to the
+  captures and nothing else. The gesture recordings, the model, the labels and
+  the registry all live elsewhere under files/ and are deliberately out of reach.
+-->
+<paths>
+    <files-path name="motionkey_media" path="media/" />
+</paths>

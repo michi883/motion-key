@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!--
+      Haptic confirmation of a fired gesture. Install-time permission, so there
+      is no runtime request. Without it Vibrator.vibrate() throws SecurityException
+      from inside the recognition loop; ActionDispatcher no longer lets that
+      escape, but the feedback itself matters when the phone is across the room.
+    -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <uses-feature android:name="android.hardware.camera.front" android:required="true" />
+
+    <application
+        android:label="MotionKey"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          Lets the user share a photo or video a gesture captured.
+
+          Captures live in app-private storage and never touch the gallery, so
+          without this there is no way to get one out of MotionKey — which would
+          make "take a photo" an action whose result the user cannot use. The
+          provider is not exported and grants read access per Intent, scoped by
+          res/xml/file_paths.xml to the media directory alone.
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.media"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

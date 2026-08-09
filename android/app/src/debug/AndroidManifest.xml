@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug-only overlay.
+
+  Android blocks cleartext HTTP by default since API 28, which would make every
+  upload/train/fetch in the demo flow fail with "CLEARTEXT communication not
+  permitted". The MotionKey server is a local, unauthenticated hackathon service
+  reached over `adb reverse` (127.0.0.1) or a LAN address, so plain HTTP is the
+  point — but only in debug builds. Release builds keep the platform default.
+
+  Recognition itself never uses the network, so this affects the teach/train
+  round trip only.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:usesCleartextTraffic="true" />
+</manifest>

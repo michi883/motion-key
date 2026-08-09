@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+
+# Secrets and signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+
+# Server runtime state
+server/storage/
+
+# Android
+# MediaPipe's Hand Landmarker bundle (~7.5 MB) is fetched by the Gradle build,
+# not committed — see android/app/build.gradle.kts.
+android/app/src/main/assets/hand_landmarker.task
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/.kotlin/
+android/.cxx/
+android/captures/
+*.apk
+*.aab
+
+# Editors, local agents, and OS state
+.idea/
+.vscode/
+.claude/settings.local.json
+*.swp
+*.log
+.DS_Store
+
+# NOTE: benchmarks/results/ is deliberately NOT ignored — committed results
+# back every optimization claim in the README.

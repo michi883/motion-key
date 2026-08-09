@@ -1,0 +1,11 @@
+# Repo-wide lint/format settings.
+#
+# trainer/pyproject.toml carries the same values for the trainer package; this
+# file is what makes `ruff check .` / `ruff format .` from the repo root treat
+# server/ the same way, instead of falling back to ruff's 88-column default and
+# reformatting it on every run.
+line-length = 100
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "I", "UP", "B"]
